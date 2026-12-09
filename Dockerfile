@@ -2,7 +2,7 @@
 
 # --- base: the one node:24-alpine image every stage starts from, pinned by digest
 # so a rebuild gets the same base. Renovate's digest PRs move the pin. ---
-FROM node:24-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54 AS base
+FROM node:24-alpine@sha256:7d55d6023106f9c90ddf946e98fcbc979b53c2f5141e7b5b9fd3d115330e832a AS base
 
 # --- deps: install all deps (dev deps are needed to build) ---
 FROM base AS deps
